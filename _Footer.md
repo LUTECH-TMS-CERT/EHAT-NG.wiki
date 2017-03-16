@@ -1,0 +1,1 @@
+![lutech_logo](http://www.lutech.it/wp-content/uploads/2013/10/Logo_Lutech_TM-300x42.png)
